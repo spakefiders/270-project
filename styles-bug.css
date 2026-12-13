@@ -1,0 +1,224 @@
+<!-- Page Owner: Isaiah Miller -->
+
+/* Sea Creatures Style Sheet */
+
+/*
+    Style Note
+*/
+
+html {
+    
+}
+
+* {
+    scroll-behavior: smooth;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    line-height: 1.6;
+    background: linear-gradient(180deg, azure 0%, aqua, darkblue, black 90%);
+    display: flex;
+    flex-direction: column;
+    min-height: 200vh;
+}
+
+header, nav, main, footer {
+    padding: 0.8rem;
+}
+
+header {
+    
+}
+
+h1 {
+    font-size: 1.6rem;
+    color: midnightblue;
+    filter: drop-shadow(5px 5px 8px rgba(0, 0, 0, 0.4));
+}
+
+h2 {
+    font-size: 1.2rem;
+    color: yellow;
+    filter: drop-shadow(5px 5px 8px rgba(0, 0, 0, 0.4));
+}
+
+h3 {
+    font-size: 1rem;
+    color: yellow;
+    filter: drop-shadow(5px 5px 8px rgba(0, 0, 0, 0.4));
+}
+
+p {
+    font-size: ;
+    color: ;
+}
+
+a {
+    text-decoration: ;
+    color: ;
+}
+
+nav {
+    width: 100%;
+    padding: 0;
+    border-radius: 25px;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    justify-content: center;
+    background: #8C0826;
+    border-radius: 20px;
+}
+
+nav li {
+    flex: 1;
+	padding: 16px;
+}
+
+nav a {
+    display: block;
+    text-align: center;
+    padding: 0.25rem;
+    border-radius: 20px;
+    background: #570303;
+    color: #FFFFFF;
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+nav a:hover {
+    color: ;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+}
+
+nav a:active {
+    color: ;
+    transform: translateY(1px);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.seanav {
+    display: flex;
+    position: sticky;
+    width: 100%;
+    padding: 0;
+    bottom: 0;
+    z-index: 1000;
+    justify-content: center;
+}
+
+.seanav ul {
+    flex-direction: row;
+}
+
+.seanav a {
+
+}
+
+main {
+    flex-grow: 1;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.container div {
+
+}
+
+.fish-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    padding: 1.25rem;
+}
+
+.fish-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.fish-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+}
+
+.fish-card:active {
+  transform: translateY(1px);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.title {
+    font-size: 1.5rem;
+    background: linear-gradient(180deg, aqua, darkblue);
+    color: white;
+    padding: 0.625rem;
+    font-weight: bold;
+}
+
+.bio {
+    font-size: 1rem;
+    background: linear-gradient(0deg, aqua, darkblue);
+    color: white;
+    padding: 0.625rem;
+}
+
+form {
+    padding: ;
+}
+
+fieldset {
+    padding: ;
+}
+
+footer {
+    background: black;
+    color: white;
+    height: ;
+    margin-bottom: 0;
+    text-align: center;
+}
+
+@media (min-width: 768px) {
+
+    h1 {
+        font-size: ;
+    }
+
+    nav ul {
+        flex-direction: row;
+    }
+
+    nav a {
+        padding: ;
+    }
+
+    .seanav {
+        justify-content: right;
+    }
+
+    .seanav ul {
+        flex-direction: column;
+    }
+
+    .container {
+        flex-direction: row;
+    }
+
+    .fish-grid {
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+    }
+
+}
