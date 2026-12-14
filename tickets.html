@@ -5,31 +5,32 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Tickets and Reservations</title>
-  <link rel="stylesheet" href="styles_main.css">
+  <link rel="stylesheet" href="styles_ticket.css">
 </head>
 
 <body>
   <header>
     <h1>Tickets and Reservations</h1>
-    <p>Plan Your Adventure Here!</p>
+    <h3>Plan Your Adventure Here!</h3>
   </header>
   <main>
 		  
     <nav>
       <ul>
-	<li><a href="index.html">Home</a></li>
-	<li><a href="dinosaurs.html">Dinosaurs</a></li>
-	<li><a href="primates.html">Primates</a></li>
-	<li><a href="sea-creature.html">Sea Creatures</a></li>
-	<li><a href="bug.html">Bugs</a></li>
-      <ul>
+	<li><h2><a href="index.html">Home</a></h2></li>
+	<li><h2><a href="dinosaurs.html">Dinosaurs</a></h2></li>
+	<li><h2><a href="primates.html">Primates</a></h2></li>
+	<li><h2><a href="sea-creature.html">Sea Creatures</a></h2></li>
+	<li><h2><a href="bug.html">Bugs</a></h2></li>
+      </ul>
     </nav>
 
-    <br><br>
+<div class="container">
+  <div class="item">
     <section id="tickets">
 	<fieldset>
 	  <legend><h2>TICKETS</h2></legend>
-	  <p>(10$ per person)<p>
+	  <h3>(10$ per person)<h3>
 		<label for="name">Name:</label>
 		<input type="name" id="name" class="textbox" required>
 		<br><br>
@@ -45,11 +46,13 @@
 		<button type="submit" class="submit-button">Submit</button>
 	</fieldset>
     </section>
+  </div>
     <br><br>
+  <div class="item">
     <section id="reserve">
       <fieldset>
 	<legend><h2>RESERVE</h2></legend>
-	<p>Make reservations for a special event!</p>
+	<h3>Make reservations for a special event!</h3>
 	<label for="reason">Reason:</label>
 	    <select id="reason" name="reason" required>
 	        <option value="">Select an Occasion</option>
@@ -65,7 +68,8 @@
 	<button type="submit" class="submit-button">Submit</button>
       </fieldset>
     </section>
-	 
+  </div>
+</div>	 
   </main>
 </body>
 </html>

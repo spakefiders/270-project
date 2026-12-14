@@ -1,114 +1,132 @@
 <!-- Page Owner: Isaiah Miller -->  
- 
- <style>
-    body {
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
-      margin: 0;
-      padding: 0;    
-	  background:
-    }
-	
-	fieldset{
-		background-color: #8C0826	;
-		border-radius: 15px;
-	}
-	
-	nav li {
-	float: down;
-	}
-	
-	li a {
-	display: block;
-	color: white;
-	text-align: center;
-	padding: 16px;
-	text-decoration: none;
-	}
-	
-    :focus-visible{
-	outline: 0.4rem double black;
-	}
 
-    button:hover,
-	button:focus-visible{
-		transform: scale(1.2);
-
-	}
+* {
+    font-family: Arial, sans-serif;
+}
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
 	
-	button{
-		background-color: #E4FFBA;	
-		transition: transform 0.12s ease;
-		border-radius: 6px;	
-		
-	}		
-	
-    header, nav, main, footer {
-      padding: 0.3rem;
-	  
-    }
-	
-    h2{
-	text-align: center;
-    }
-	
-    p{
+fieldset {
+    background-color: #8C0826;
+    border-radius: 1rem;
     text-align: center;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+}
+
+nav {
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    top: 0;
+    z-index: 1000;
+    border-radius: 1.5rem;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    justify-content: center;
+    padding: 0;
+    background: #8C0826;
+    border-radius: 1.25rem;
+    border: 0.125rem solid white;
+}
+
+nav li {
+    flex: 1;
+    padding: 0;
+}
+
+nav a {
+    display: block;
+    text-align: center;
+    padding: 0;
+    border-radius: 1.25rem;
+    background: #570303;
+    color: #FFFFFF;
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+nav a:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+}
+
+nav a:active {
+    transform: translateY(1px);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+:focus-visible {
+    outline: 0.4rem double black;
+}
+
+button:hover, button:focus-visible {
+    transform: scale(1.2);
+}
+	
+button {
+    background-color: #E4FFBA;	
+    transition: transform 0.12s ease;
+    border-radius: 0.375rem;	
+}		
+	
+header, nav, main, footer {
+    padding: 0.3rem;
+}
+	
+h2 {
+    text-align: center;
+}
+	
+p {
+    text-align: center;
+}
+	
+img{
+    border-radius: 0.375rem;
+}
+	
+h3{
+    text-align: center;
+}
+	
+header {
+    background: #BF4A2C;
+    color: black;
+    text-align: center;
+}
+	
+main {
+    padding: 1rem;
+    background-image: linear-gradient(to bottom, #BF4A2C, #733224);
+}
+	
+@media (min-width: 768px){
+    .container {
+        flex-direction: column;
     }
-	
-	img{
-		border-radius: 6px;
-	}
-	
-	
-    h3{
-	text-align: center;
-    }
-	
-    header {
-      background: #BF4A2C;
-      color: black;
-	  text-align: center;
-    }
-	
     nav {
-      background: #8C0826;
-	  border-radius: 25px;  
+        position: sticky;
     }
-	
     nav ul {
-      list-style: none;
-      gap: 0.2rem;
-      padding: 0;
-      background: #570303;
-      letter-spacing: 4px;
-	  border-radius: 20px;
-
+        flex-direction: row;
     }
-	
+    nav li {
+        padding: 0.25rem;
+    }
 
-	
     nav a {
-      text-decoration: none;
-      color: black;
-	  transition: transform 0.12s ease;
+        padding: 0.25rem;
     }
-	
-    main {
-      padding: 1rem;
-      background-image: linear-gradient(to bottom, #BF4A2C, #733224	);
-    }
-	
-	
-	nav a:hover,
-	nav a:focus-visible{
-		transform: scale(1.2);
-	}
-	
-	
-	@media (min-width: 768px){
-		nav ul{
-			display: flex;
-		}
-	}
-  </style>
+}
