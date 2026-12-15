@@ -2,7 +2,7 @@
  
  <style>
     body {
-      font-family: Arial, sans-serif;
+      font-family: font-family: "Roboto", sans-serif;
       line-height: 1.6;
       margin: 0;
       padding: 0;    
@@ -54,10 +54,19 @@
 	
     p{
     text-align: center;
+	font-family: "Roboto", sans-serif;
+	font-size: 1.1rem;
     }
 	
 	img{
+		max-width: 10em;
+		max-height: 10em;
+		object-fit: cover;
+		display: block;
 		border-radius: 6px;
+		transition: transform 0.12s ease;
+		margin-left: auto;
+		margin-right: auto;
 	}
 	
 	
@@ -77,20 +86,21 @@
     }
 	
     nav ul {
+	  display: flex;
       list-style: none;
       gap: 0.2rem;
       padding: 0;
       background: #570303;
       letter-spacing: 4px;
 	  border-radius: 20px;
-
+	  flex-direction: column;
     }
 	
 
 	
     nav a {
       text-decoration: none;
-      color: black;
+      color: white;
 	  transition: transform 0.12s ease;
     }
 	
@@ -106,9 +116,20 @@
 	}
 	
 	
+	img:hover,
+	img:focus-visible{
+		transform: scale(1.5);
+	}
+	
 	@media (min-width: 768px){
 		nav ul{
-			display: flex;
+			flex-direction: row;
+			gap: 0.2rem;
+			padding: 0;
+			background: #570303;
+			letter-spacing: 4px;
+			border-radius: 20px;
+
 		}
 	}
   </style>
