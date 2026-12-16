@@ -1,0 +1,221 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;  /* Day 2: which body font suits your artist? */
+    line-height: 1.6;
+    color: #2d3142;
+    background-color: #f0f0f0;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, serif;  /* Day 2: which heading font suits your artist? */
+    font-weight: 700;
+  text-align: margin-left;
+}
+
+h1 {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    color: white;
+}
+
+h3 {
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+}
+
+p {
+    margin-bottom: 2rem;
+}
+
+
+
+
+.main-nav {
+    background-color: white;
+    padding: 1rem 2rem;
+
+
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+      border-radius: 20px;
+}
+
+.main-nav a {
+    color: blue;
+    text-decoration: none;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.main-nav a:hover {
+    color: #ef8354;
+}
+
+
+.hero {
+    background: linear-gradient(135deg, #4f5d75 0%, #2d3142 100%);
+    color: #f0f0f0;
+    text-align: center;
+    padding: 8rem 2rem 6rem 2rem;
+}
+
+/* Gallery page: should it echo the hero, or be quieter? Either way, a
+   visitor should know they're still on the same site. */
+.page-header {
+    background: linear-gradient(135deg, #4f5d75 0%, #2d3142 100%);
+    color: #f0f0f0;
+    text-align: center;
+    padding: 3rem 1rem;
+}
+
+.tagline {
+    font-size: 1.25rem;
+    font-style: italic;
+    color: #bfc0c0;
+}
+
+
+
+
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 0 4px;
+}
+.artwork-card {
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.image-container {
+    overflow: hidden;
+}
+
+.image-container img {
+    width: 15%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+/* POSITIONING: Each gallery image needs a caption positioned over it.
+   Phones can't hover, so what does a visitor on a phone see? What, if
+   anything, changes on a larger screen? */
+
+.artwork-info {
+    padding: 1.5rem;
+}
+
+.medium {
+    font-style: italic;
+    font-size: 0.9rem;
+}
+
+/
+.annotation,
+.description {
+    line-height: 1.5;
+}
+
+
+
+
+
+
+/
+
+.social-links {
+    /* POSITIONING: These should always be within reach, wherever the visitor
+       has scrolled. Where can they sit so they never permanently hide your
+       content, especially at the bottom of a 375px phone screen? */
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.social-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    background-color: Blue;
+    color: white;
+    text-decoration: none;
+    border-radius: 50%;
+    font-weight: bold;
+    font-size: 0.875rem;
+}
+
+.social-links a:hover {
+    background-color: #ef8354;
+}
+
+
+/* ============================================
+   FOOTER (both pages)
+   ============================================ */
+
+footer {
+    background-color: white;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    margin-top: 4rem;
+}
+
+footer p {
+    margin-bottom: 0.5rem;
+}
+
+.disclaimer {
+    font-size: 0.875rem;
+    font-style: italic;
+}
+
+
+
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    .hero {
+        padding: 4rem 1rem 3rem 1rem;
+    }
+
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .main-nav ul {
+        flex-direction: column;
+        gap: 1rem;
+        align-items: center;
+    }
+}
